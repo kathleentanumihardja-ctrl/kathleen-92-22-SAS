@@ -1,0 +1,540 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.scroll-target {
+  scroll-margin-top: 24px;
+}
+
+body {
+  background-image: url('bggggg\ illll.jpg'); 
+  background-size: cover;          
+  background-position: center;     
+  background-repeat: no-repeat;    
+  background-color: #fbcfe8;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- HEADER BANNER FULL UJUNG KE UJUNG --- */
+.full-banner {
+  width: 100%;
+  line-height: 0;
+}
+
+.full-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- SUB-BAR SATU BARIS DENGAN JEDA RAPI --- */
+.full-subbar {
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: #59ffe3;
+  position: relative;
+  z-index: 100;
+}
+
+.nav-dropdown {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.nav-dropdown .img-nav-btn {
+  width: 100%;
+}
+
+.img-nav-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  display: block;
+  text-decoration: none;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #fffbf5;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
+  transition: transform 0.2s ease, filter 0.2s ease, border-color 0.2s ease;
+}
+
+.img-nav-btn img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.img-nav-btn:hover,
+.nav-dropdown:hover .img-nav-btn {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  border-color: #fde047;
+  z-index: 2;
+}
+
+/* --- MENU DROPDOWN GAMBAR SAAT HOVER --- */
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-top: 8px;
+  width: 190px;
+  z-index: 999;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-box {
+  background-color: #26c6aa;
+  border: 3px solid #fffbf5;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sub-img-link {
+  display: block;
+  text-decoration: none;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #fffbf5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, filter 0.2s ease, border-color 0.2s ease;
+}
+
+.sub-img-link img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.sub-img-link:hover {
+  transform: scale(1.04);
+  filter: brightness(1.06);
+  border-color: #fde047;
+}
+
+/* Main Container */
+.beranda-area {
+  max-width: 1080px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.beranda-area .main-container {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* --- MAIN TITLE --- */
+.beranda-area .main-title {
+  text-align: center;
+  color: #6ee7b7;
+  -webkit-text-stroke: 1.5px #0f766e;
+  text-shadow: 2px 2px 0px #0f766e;
+  font-size: 2.6rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+  
+  border: 4px solid #f43f5e;
+  border-radius: 20px;
+  padding: 15px 20px;
+  background-color: rgba(255, 251, 245, 0.92);
+  box-shadow: 0 8px 20px rgba(244, 63, 94, 0.25);
+  backdrop-filter: blur(5px);
+}
+
+.beranda-area .main-title:hover {
+  color: #fde047;
+  -webkit-text-stroke: 1.5px #be185d;
+  text-shadow: 2px 2px 0px #be185d;
+  border-color: #a855f7;
+  transform: scale(1.02);
+}
+
+/* --- CONTENT BOX (Kotak Informasi) --- */
+.beranda-area .content-box {
+  background-color: rgba(255, 251, 245, 0.92); 
+  border: 4px solid #a855f7;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(168, 85, 247, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+.beranda-area .content-box h2 {
+  color: #8b5cf6;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  border-bottom: 2px solid rgba(168, 85, 247, 0.3);
+  padding-bottom: 8px;
+  text-align: center;
+}
+
+.beranda-area .content-box p {
+  color: #4b5563;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.beranda-area .sub-section {
+  margin-bottom: 14px;
+}
+
+.beranda-area .highlight-sub {
+  background-color: #fdf4ff;
+  border: 2px solid rgba(168, 85, 247, 0.35);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.beranda-area .sub-section h3 {
+  color: #db2777;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.beranda-area .info-list {
+  margin: 6px 0 12px 22px;
+  color: #4b5563;
+  line-height: 1.55;
+  font-size: 0.93rem;
+}
+
+.beranda-area .info-list li {
+  margin-bottom: 5px;
+}
+
+.beranda-area .example-box {
+  background-color: #eaf5e8;
+  border-left: 4px solid #4C9F38;
+  padding: 10px 15px;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.9rem;
+  color: #244d19;
+  margin-top: 8px;
+}
+
+.beranda-area .section-divider {
+  border: 0;
+  border-top: 2px dashed rgba(168, 85, 247, 0.3);
+  margin: 25px 0;
+}
+
+/* --- SIDE-BY-SIDE LAYOUT (Teks dan Gambar Kerja Sama Berdampingan) --- */
+.beranda-area .side-layout {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.beranda-area .side-layout.reverse {
+  flex-direction: row-reverse;
+}
+
+.beranda-area .text-side {
+  flex: 1;
+}
+
+.beranda-area .image-side {
+  flex: 0 0 280px;
+  text-align: center;
+}
+
+.beranda-area .image-side img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.beranda-area .image-side img:hover {
+  transform: scale(1.03);
+  border-color: #f43f5e;
+}
+
+.beranda-area .img-caption {
+  display: block;
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  font-style: italic;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* --- TUJUAN / PANCASILA SDG GRID CONTAINER --- */
+.beranda-area .sdgs-container {
+  background-color: rgba(255, 251, 245, 0.92);
+  border: 4px solid #14b8a6;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(20, 184, 166, 0.25);
+  backdrop-filter: blur(5px);
+}
+
+.beranda-area .section-title {
+  color: #0f766e;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.beranda-area .sdgs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Kartu Sila Pancasila dengan Efek Hover Pop-up Overlay */
+.beranda-area .sdg-card {
+  position: relative;
+  min-height: 250px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 3px solid #a855f7;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.beranda-area .sdg-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.beranda-area .sdg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(139, 92, 246, 0.96);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  text-align: center;
+  opacity: 0;
+  overflow-y: auto;
+  transition: opacity 0.3s ease;
+}
+
+.beranda-area .sdg-overlay h3 {
+  color: #fde047;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.beranda-area .sdg-overlay p {
+  color: #ffffff;
+  font-size: 0.8rem;
+  line-height: 1.42;
+}
+
+.beranda-area .sdg-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  border-color: #f43f5e;
+  box-shadow: 0 10px 25px rgba(244, 63, 94, 0.35);
+}
+
+.beranda-area .sdg-card:hover .sdg-overlay {
+  opacity: 1;
+}
+
+/* --- BAGIAN 3: PENERAPAN PANCASILA DALAM KERJA SAMA ANTARNEGARA --- */
+.beranda-area .pancasila-application-box {
+  border-color: #ec4899;
+  box-shadow: 0 8px 20px rgba(236, 72, 153, 0.22);
+}
+
+.beranda-area .intro-lead {
+  color: #374151;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.beranda-area .pancasila-qa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.beranda-area .qa-card {
+  background-color: #ffffff;
+  border: 2px solid rgba(168, 85, 247, 0.45);
+  border-top: 5px solid #8b5cf6;
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.12);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.beranda-area .qa-card:hover {
+  transform: translateY(-4px);
+  border-color: #f43f5e;
+  border-top-color: #f43f5e;
+  box-shadow: 0 8px 18px rgba(244, 63, 94, 0.2);
+}
+
+.beranda-area .qa-card h3 {
+  color: #db2777;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.beranda-area .qa-card p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+/* Kartu ke-4 melebar ke samping (teks di kiri, foto di kanan) */
+.beranda-area .qa-card.qa-card-side {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.beranda-area .qa-card.qa-card-side .card-photo {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.beranda-area .qa-card.qa-card-side .qa-text-side {
+  flex: 1;
+}
+
+.beranda-area .qa-card.qa-card-side .qa-image-side {
+  flex: 0 0 260px;
+  text-align: center;
+}
+
+.beranda-area .qa-card.qa-card-side .img-caption {
+  margin-bottom: 0;
+}
+
+/* --- BAGIAN 4: AKSI PELAJAR --- */
+.beranda-area .student-action-box {
+  border-color: #38bdf8;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.22);
+}
+
+.beranda-area .action-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.beranda-area .action-card {
+  background-color: #ffffff;
+  border: 2px solid rgba(20, 184, 166, 0.45);
+  border-top: 5px solid #14b8a6;
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 4px 12px rgba(20, 184, 166, 0.12);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.beranda-area .action-card:hover {
+  transform: translateY(-4px);
+  border-color: #ec4899;
+  border-top-color: #ec4899;
+  box-shadow: 0 8px 18px rgba(236, 72, 153, 0.2);
+}
+
+.beranda-area .action-card h3 {
+  color: #0f766e;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.beranda-area .action-card p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+/* Foto di dalam kartu Bagian 3 & Bagian 4 */
+.beranda-area .card-photo {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid #38bdf8;
+  display: block;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.beranda-area .card-photo:hover {
+  transform: scale(1.02);
+  border-color: #f43f5e;
+}
+
+/* --- CTA CONTAINER (Tombol Bawah) --- */
+.beranda-area .cta-container {
+  background-color: rgba(255, 251, 245, 0.92);
+  border: 4px solid #f43f5e;
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(244, 63, 94, 0.25);
+  backdrop-filter: blur(5px);
+}
+
+.beranda-area .cta-container h2 {
+  color: #e11d48;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+

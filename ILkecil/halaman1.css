@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-image: url(bggggg\ illll.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #fbcfe8; /* Pink pastel lembut sesuai latar banner */
+
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.main-container {
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* --- judul --- */
+.main-title {
+  text-align: center;
+  color: #6ee7b7; /* Hijau mint cerah seperti teks "Jiwa yang Sehat" */
+  -webkit-text-stroke: 1.5px #0f766e; /* Outline hijau tosca tua */
+  text-shadow: 3px 3px 0px #0f766e;
+  font-size: 2.6rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+
+  border: 4px solid #f43f5e; /* Pink coral cerah */
+  border-radius: 20px;
+  padding: 15px 20px;
+  background-color: rgba(255, 251, 245, 0.92); /* Krem putih terang */
+  box-shadow: 0 8px 20px rgba(244, 63, 94, 0.25);
+  backdrop-filter: blur(5px);
+}
+
+.main-title:hover {
+  color: #fde047; /* Kuning cerah saat di-hover */
+  -webkit-text-stroke: 1.5px #be185d;
+  text-shadow: 3px 3px 0px #be185d;
+  border-color: #a855f7;
+  transform: scale(1.02);
+}
+
+/* --- penjelasan --- */
+.info-box {
+  background-color: rgba(255, 251, 245, 0.92);
+  color: #4c1d95;
+  border: 4px solid #a855f7; /* Ungu lilac */
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(168, 85, 247, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+.info-box h2 {
+  color: #8b5cf6; /* Ungu seperti teks "Masa depan yang Hebat!" */
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.info-box p {
+  color: #4b5563; /* Abu-abu tua agar nyaman dibaca di background terang */
+  line-height: 1.6;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* --- galeri --- */
+.gallery-container {
+  background-color: rgba(255, 251, 245, 0.92);
+  border: 4px solid #38bdf8; /* Biru langit cerah (warna Stuffy si naga) */
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.25);
+  backdrop-filter: blur(5px);
+}
+
+.gallery-subtitle {
+  color: #0284c7;
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.image-gallery {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 10px 5px;
+  scroll-behavior: smooth;
+}
+
+.image-gallery img {
+  width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid #f472b6;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.08);
+  border-color: #14b8a6; /* Hijau tosca */
+  box-shadow: 0 10px 25px rgba(20, 184, 166, 0.35);
+  z-index: 5;
+}
+
+.image-gallery::-webkit-scrollbar {
+  height: 8px;
+}
+.image-gallery::-webkit-scrollbar-track {
+  background: #fce7f3;
+  border-radius: 4px;
+}
+.image-gallery::-webkit-scrollbar-thumb {
+  background-color: #f472b6;
+  border-radius: 4px;
+}
+
+/* --- sdgs jenis jenis --- */
+.sdgs-container {
+  background-color: rgba(255, 251, 245, 0.92);
+  border: 4px solid #14b8a6; /* Tosca segar */
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(20, 184, 166, 0.25);
+  backdrop-filter: blur(5px);
+}
+
+.sdgs-title {
+  color: #0f766e;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sdgs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* sdg nilainya */
+.sdg-card {
+  position: relative;
+  height: 220px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 3px solid #a855f7;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sdg-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sdg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(139, 92, 246, 0.93); /* Overlay ungu ceria */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.sdg-overlay h3 {
+  color: #fde047; /* Kuning cerah agar kontras */
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.sdg-overlay p {
+  color: #ffffff;
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+/* hover buat sdg */
+.sdg-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  border-color: #f43f5e;
+  box-shadow: 0 10px 25px rgba(244, 63, 94, 0.35);
+}
+
+.sdg-card:hover .sdg-overlay {
+  opacity: 1;
+}
+
+/* Ajakan */
+.cta-container {
+  background-color: rgba(255, 251, 245, 0.92);
+  border: 4px solid #f43f5e;
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(244, 63, 94, 0.25);
+  backdrop-filter: blur(5px);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-container:hover {
+  border-color: #14b8a6;
+  box-shadow: 0 10px 25px rgba(20, 184, 166, 0.35);
+}
+
+.cta-container h2 {
+  color: #e11d48;
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.cta-container p {
+  color: #4b5563;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+.cta-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #f43f5e, #fb7185); /* Gradien pink seperti label sub-banner */
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: 3px solid #fde047; /* List kuning cerah */
+  box-shadow: 0 4px 15px rgba(244, 63, 94, 0.35);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px) scale(1.04);
+  background: linear-gradient(135deg, #14b8a6, #34d399); /* Berubah jadi hijau mint saat hover */
+  border-color: #0f766e;
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(20, 184, 166, 0.45);
+}
